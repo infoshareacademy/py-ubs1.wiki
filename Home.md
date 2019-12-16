@@ -37,11 +37,14 @@ You should be able to create the class by passing the ammounts as keyword parame
 Create method 'update', that takes keyword parameters and adjust the count for each keyword.
 
 
-Example creation:
+Example creation: 
+
 z = Zoo(lion=3, panther=2)
 
-Example update
+Example update 
+
 z.update(lion=-1, cheetah=2)
 
-Example initial count:
+Example initial count: 
+
 initial_count = {'lion' : 2, 'tiger' : 4, 'parrot': 11, 'giraffe' : 2}
