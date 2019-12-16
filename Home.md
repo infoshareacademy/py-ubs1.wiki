@@ -1,7 +1,23 @@
 ISAPython - 20191206 - UBS Group #1
 ===================================
 
-Task 1
+*Task 1*
+
+Implement a function that should take one parameter as input called the_list.
+
+Function should return a new list that is based only on last 5 elements of input list.
+
+Elements of new list should be squared values of original element, but only if original element contained digit '7'.
+
+For example, for input list:
+
+[1, 1, 3, 4, 7, 7, 2]
+
+The return list should be:
+
+[49, 49]
+
+LEVEL UP: try to use as few lines of code as possible.
 
 
 Task 2
