@@ -38,10 +38,10 @@ Create method 'update', that takes keyword parameters and adjust the count for e
 
 
 Example creation:
-z = Zoo('lion'=3, 'panther'=2)
+z = Zoo(lion=3, panther=2)
 
 Example update
-z.update('lion'=-1, 'cheetah'=2)
+z.update(lion=-1, cheetah=2)
 
 Example initial count:
 initial_count = {'lion' : 2, 'tiger' : 4, 'parrot': 11, 'giraffe' : 2}
