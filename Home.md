@@ -1,6 +1,10 @@
 ISAPython - 20191206 - UBS Group #1
 ===================================
 
+**Cheatsheets**
+
+https://ehmatthes.github.io/pcc/cheatsheets/README.html
+
 **Task 1**
 
 Implement a function that should take one parameter as input called the_list.
