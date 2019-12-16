@@ -1,7 +1,7 @@
 ISAPython - 20191206 - UBS Group #1
 ===================================
 
-*Task 1*
+**Task 1**
 
 Implement a function that should take one parameter as input called the_list.
 
@@ -18,10 +18,4 @@ The return list should be:
 [49, 49]
 
 LEVEL UP: try to use as few lines of code as possible.
-
-
-Task 2
-
-
-Task 3
 
