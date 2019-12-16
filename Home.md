@@ -44,4 +44,4 @@ Example update
 z.update('lion'=-1, 'cheetah'=2)
 
 Example initial count:
-initial_count = {'lion' : 2, 'tiger' : 4, 'parrot': 11, 'giraffe' : }
+initial_count = {'lion' : 2, 'tiger' : 4, 'parrot': 11, 'giraffe' : 2}
