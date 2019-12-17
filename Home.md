@@ -85,3 +85,23 @@ class OriginalCar(object):
 Implement __len__ method and use it in __repr__ method implementation.
 
 __len__ should return ammount of all animals (every kind) currently in the Zoo.
+
+**TASK 5**
+
+Sort list of cars by the ratio of max_speed to weight of car.
+
+```
+cars = [Car(202, 2250), Car(190, 2200), Car(180, 2100), Car(160, 1100)]
+```
+
+
+```
+class Car(object):
+    def __init__(self, max_speed, weight):
+        self.max_speed = max_speed
+        self.weight = weight
+    
+    def __repr__(self):
+        return f"Car(max_speed={self.max_speed}, weight={self.weight})"
+```
+
