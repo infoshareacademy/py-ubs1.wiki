@@ -105,3 +105,38 @@ class Car(object):
         return f"Car(max_speed={self.max_speed}, weight={self.weight})"
 ```
 
+
+**TASK 6**
+
+Implement `log` decorator function that will print out into console (standard out) information that includes:
+1. what is the name of called function/method?
+2. what are positional attributes passed to function/method?
+3. what are keyword attributes passed to function/method?
+
+
+Example code of decorator with example usage. Observer when exception is raised if user is not admin. This means that decorator `check_is_admin` was called.
+```
+def check_is_admin(f):
+    def wrapper(*args, **kwargs):
+        if kwargs['username'] != 'admin':
+            raise Exception("User not allowed.")
+        return f(*args, **kwargs)    
+        
+    return wrapper
+
+class Store(object):
+    
+    @check_is_admin
+    def get_food(self, username, food):
+        return {}
+    
+    @check_is_admin
+    def put_food(self, username, food):
+        return
+
+
+# Everything is fine. User is admin. No exeception will be raised.
+Store().get_food(username="admin", food=[])
+# Line below will raise exception
+Store().get_food(username="normaluser", food=[])
+```
