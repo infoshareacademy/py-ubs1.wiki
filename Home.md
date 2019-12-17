@@ -78,3 +78,10 @@ class OriginalCar(object):
     def __repr__(self):
         return f"Car({self.color}, {self.speed})"
 ```
+
+
+**TASK 4**
+
+Implement __len__ method and use it in __repr__ method implementation.
+
+__len__ should return ammount of all animals (every kind) currently in the Zoo.
