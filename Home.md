@@ -63,3 +63,18 @@ class Zoo(object):
 #             self.count[k] = self.count.get(k, 0) + kwargs[k]
             self.count[k] = max(0, self.count.get(k, 0) + kwargs[k])
 ```
+
+**TASK 3**
+
+Impelement __repr__ method.
+
+Example:
+```
+class OriginalCar(object):
+    def __init__(self, color, speed=0):
+        self.color = color
+        self.speed = speed
+        
+    def __repr__(self):
+        return f"Car({self.color}, {self.speed})"
+```
