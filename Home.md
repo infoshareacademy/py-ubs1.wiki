@@ -254,3 +254,11 @@ with open('files/base.txt') as file_object:
 #    print(s.split("\n"))
 
 ```
+
+**TASK 12**
+
+List for counters for words present in the file. What are the 10 most popular words?
+
+
+File to process:
+https://raw.githubusercontent.com/infoshareacademy/py-ubs1/master/labs/files/pg28198.txt
