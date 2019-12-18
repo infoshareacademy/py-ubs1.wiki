@@ -235,3 +235,22 @@ Get rid of all whitespace characters (spaces, tabs, newlines, etc.) in a file to
 
 File to download (use 'Save Page As...' in Browser 'File' menu):
 https://raw.githubusercontent.com/infoshareacademy/py-ubs1/master/labs/files/msg.txt
+
+
+```
+with open('files/base.txt') as file_object:
+    lines = file_object.readlines()
+    print(lines)
+    
+    new_lines = [l for l in lines]
+    print(new_lines)
+    
+    print("\n".join(new_lines))
+    
+#     for L in file_object:
+#         print(L.strip())
+        
+#    s = file_object.read()
+#    print(s.split("\n"))
+
+```
