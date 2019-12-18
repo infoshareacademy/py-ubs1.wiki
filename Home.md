@@ -228,3 +228,10 @@ print(C)
 # Output:
 # {'c'}
 ```
+
+**TASK 11**
+
+Get rid of all whitespace characters (spaces, tabs, newlines, etc.) in a file to reveal a message. Print it out as one line.
+
+File to download (use 'Save Page As...' in Browser 'File' menu):
+https://raw.githubusercontent.com/infoshareacademy/py-ubs1/master/labs/files/msg.txt
