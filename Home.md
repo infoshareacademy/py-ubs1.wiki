@@ -188,8 +188,12 @@ Create a function to find unique values in dictionary.
 
 For input:
 
+```
 {1: "a", 2: "b", 3:"a"}
+```
 
 The result output should be:
 
+```
 ["a", "b"]
+```
