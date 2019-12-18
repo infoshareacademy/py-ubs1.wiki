@@ -197,3 +197,21 @@ The result output should be:
 ```
 ["a", "b"]
 ```
+
+
+**TASK 10**
+
+Implement function has_invalid_fields that take list of strings as input. It should return True if there are parametrs other than:
+
+```
+['name', 'id', 'age']
+```
+
+Return False otherwise. Which will mean that there are only above mentioned strings on the list.
+
+
+Example input:
+['name', 'name', 'id', 'age', 'name', 'id', 'dummy']
+
+Result:
+True
