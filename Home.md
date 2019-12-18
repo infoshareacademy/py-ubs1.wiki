@@ -160,7 +160,7 @@ the following dictionary should be returned:
 BONUS: what is a simpler way to implement it?
 
 
-**TASK 6**
+**TASK 8**
 
 Create a class called utils that has 3 methods:
 
