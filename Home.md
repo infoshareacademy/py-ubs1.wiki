@@ -181,3 +181,14 @@ Example namedtuple definition and usage:
 Person = namedtuple('Person', ['name', 'age', 'gender'])
 p = Person("John", 33, "male")
 ```
+
+**TASK 9**
+
+Create a function to find unique values in dictionary.
+
+For input:
+
+{1: "a", 2: "b", 3:"a"}
+
+The result output should be:
+["a", "b"]
