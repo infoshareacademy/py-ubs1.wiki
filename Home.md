@@ -262,3 +262,11 @@ List for counters for words present in the file. What are the 10 most popular wo
 
 File to process:
 https://raw.githubusercontent.com/infoshareacademy/py-ubs1/master/labs/files/pg28198.txt
+
+```
+print(msg)
+print(msg.replace("!!", "."))
+print(msg.replace("!", ""))
+import string
+print((msg+"     .").strip(string.whitespace + ".!"))
+```
