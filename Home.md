@@ -211,7 +211,20 @@ Return False otherwise. Which will mean that there are only above mentioned stri
 
 
 Example input:
+```
 ['name', 'name', 'id', 'age', 'name', 'id', 'dummy']
+```
 
 Result:
 True
+
+Example sets use:
+
+```
+A = {'a', 'b'}
+B = {'a', 'b', 'c'}
+C = B - A
+print(C)
+# Output:
+# {'c'}
+```
