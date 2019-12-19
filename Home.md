@@ -333,3 +333,12 @@ with open("files/pg28198.txt") as f:
                  reverse=True,
                  key=itemgetter(1))[:10])           
 ```
+
+
+
+**TASK 14**
+
+Cover file 'the_list.txt' into CSV format. Figure out what is the number of columns and how are they named.
+
+File:
+https://github.com/infoshareacademy/py-ubs1/blob/master/labs/files/the_list.txt
