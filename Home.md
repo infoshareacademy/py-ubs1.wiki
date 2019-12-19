@@ -280,3 +280,56 @@ print(msg.replace("!", ""))
 import string
 print((msg+"     .").strip(string.whitespace + ".!"))
 ```
+
+
+
+**TASK 13**
+
+Based on the same file as in the previous task:
+File to process:
+https://raw.githubusercontent.com/infoshareacademy/py-ubs1/master/labs/files/pg28198.txt
+
+
+Get some additional info:
+1. What's the number of unique words?
+2. What's the most popular word that ends a sentence?
+3. What's the longest sentence in text?
+4. What's the most popular pair of words?
+
+```
+# Using translation table
+line = "Hello! bunny@storez.com That's really $$$ and ####"
+trans_table = dict.fromkeys(map(ord, string.punctuation), None)
+line = line.translate(trans_table)
+```
+
+```
+# Using regular expressions
+import re
+
+line = "Hello! bunny@storez.com That's really $$$ and ####"
+line = re.sub('[!@#$]', '', line)
+```
+
+
+```
+# SOLUTION
+from collections import defaultdict
+from operator import itemgetter
+with open("files/pg28198.txt") as f:
+    lines = f.readlines()
+    d = defaultdict(int)
+    for line in lines:
+        for c in "".join((string.punctuation,
+                          string.digits,
+                          '\ufeff')):
+            line = line.replace(c, "")
+            
+    
+        for word in line.split():
+            word = word.strip().lower()
+            d[word] += 1
+    print(sorted(list(d.items()),
+                 reverse=True,
+                 key=itemgetter(1))[:10])           
+```
