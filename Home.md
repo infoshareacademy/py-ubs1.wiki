@@ -255,6 +255,16 @@ with open('files/base.txt') as file_object:
 
 ```
 
+```
+SOLUTION:
+with open('files/msg.txt') as file_object:
+    lines = file_object.readlines()    
+    new_lines = [l.strip() for l in lines]
+    
+    msg = "".join([l for l in new_lines if l])
+    print(msg)
+```
+
 **TASK 12**
 
 List for counters for words present in the file. What are the 10 most popular words?
