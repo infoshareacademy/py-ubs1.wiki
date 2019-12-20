@@ -447,3 +447,7 @@ New CSV should have following columns.
 'A' : median value of all 'A' values in given CSV file
 'R' : most common value from all 'R' values in given CSV file
 ```
+
+**Training survey**
+
+https://ankiety.is-academy.pl/poll/-LDjsR30ylyU72y0gH8E/-Lvug3iqFL3bu4IW1CjI 
