@@ -392,7 +392,6 @@ G.01, G.02, ...
 
 
 **TASK 16**
-
 ```
 # Creating directory:
 import pathlib
@@ -425,4 +424,6 @@ NOTE: 'month' and 'day' are formatted with leading zeroes. Meaning '02' for valu
 You should create all possible CSV files for following values:
 year: 2005-2019
 month: 1-12
-id: 1-102 
+id: 1-102
+
+```
