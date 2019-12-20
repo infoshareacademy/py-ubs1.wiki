@@ -350,8 +350,8 @@ Notebook: https://raw.githubusercontent.com/infoshareacademy/py-ubs1/master/labs
 
 ```
 # Make Pandas print out all columns.
-pd.set_options('display.max_columns', None)
-pd.set_options('display.width', None)
+pd.set_option('display.max_columns', None)
+pd.set_option('display.width', None)
 ```
 
 CSV File: https://github.com/infoshareacademy/py-ubs1/blob/master/labs/files/the_list.csv
