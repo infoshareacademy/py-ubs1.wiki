@@ -397,7 +397,6 @@ G.01, G.02, ...
 # Creating directory:
 import pathlib
 pathlib.Path('files/chaos/2019/01').mkdir(parents=True, exist_ok=True)
-```
 
 Create a script to generate multiple CSV files in a nested directories structure.
 
